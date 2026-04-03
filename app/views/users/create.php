@@ -1,0 +1,48 @@
+<div class="card shadow-sm">
+    <div class="card-body">
+        <h4 class="mb-3">Crear usuario</h4>
+        <form method="POST" action="<?= APP_URL ?>/users/store" class="row g-3">
+            <input type="hidden" name="csrf_token" value="<?= csrf_token() ?>">
+
+            <div class="col-md-6">
+                <label class="form-label">Nombre completo</label>
+                <input type="text" name="full_name" class="form-control" required>
+            </div>
+            <div class="col-md-6">
+                <label class="form-label">Correo</label>
+                <input type="email" name="email" class="form-control" required>
+            </div>
+            <div class="col-md-6">
+                <label class="form-label">Contraseña</label>
+                <input type="password" name="password" class="form-control" minlength="8" required>
+            </div>
+            <div class="col-md-3">
+                <label class="form-label">Rol</label>
+                <select name="role_id" class="form-select" required>
+                    <?php foreach ($roles as $role): ?>
+                        <option value="<?= (int) $role['id'] ?>"><?= htmlspecialchars($role['name']) ?></option>
+                    <?php endforeach; ?>
+                </select>
+            </div>
+            <div class="col-md-3">
+                <label class="form-label">Departamento</label>
+                <select name="department_id" class="form-select" required>
+                    <?php foreach ($departments as $department): ?>
+                        <option value="<?= (int) $department['id'] ?>"><?= htmlspecialchars($department['name']) ?></option>
+                    <?php endforeach; ?>
+                </select>
+            </div>
+            <div class="col-md-4">
+                <label class="form-label">Estado</label>
+                <select name="status" class="form-select">
+                    <option value="active">Activo</option>
+                    <option value="inactive">Inactivo</option>
+                </select>
+            </div>
+            <div class="col-12 d-flex justify-content-between">
+                <a href="<?= APP_URL ?>/users" class="btn btn-secondary">Volver</a>
+                <button class="btn btn-primary" type="submit">Guardar</button>
+            </div>
+        </form>
+    </div>
+</div>
