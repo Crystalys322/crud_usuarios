@@ -49,3 +49,10 @@ http://localhost:8085/crud_usuarios/public
 - `/users`
 - `/roles`
 - `/departments`
+
+## Si te aparece "Not Found" en XAMPP
+
+1. Verifica que el proyecto esté en: `C:/xampp/htdocs/crud_usuarios`.
+2. Entra con esta URL exacta: `http://localhost:8085/crud_usuarios/public/`.
+3. Asegúrate de tener habilitado `mod_rewrite` en Apache (`httpd.conf`).
+4. Reinicia Apache después de cualquier cambio en `.htaccess`.
