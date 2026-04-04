@@ -1,6 +1,6 @@
 <div class="card shadow-sm">
     <div class="card-body">
-        <h4 class="mb-3">Editar usuario</h4>
+        <h4 class="mb-3"><i class="bi bi-pencil-square me-2"></i>Editar usuario</h4>
         <form method="POST" action="<?= APP_URL ?>/users/update/<?= (int) $user['id'] ?>" class="row g-3">
             <input type="hidden" name="csrf_token" value="<?= csrf_token() ?>">
 
@@ -44,8 +44,8 @@
                 </select>
             </div>
             <div class="col-12 d-flex justify-content-between">
-                <a href="<?= APP_URL ?>/users" class="btn btn-secondary">Volver</a>
-                <button class="btn btn-primary" type="submit">Actualizar</button>
+                <a href="<?= APP_URL ?>/users" class="btn btn-secondary"><i class="bi bi-arrow-left me-1"></i>Volver</a>
+                <button class="btn btn-primary" type="submit"><i class="bi bi-save2 me-1"></i>Actualizar</button>
             </div>
         </form>
     </div>

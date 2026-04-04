@@ -1,6 +1,6 @@
 <div class="card shadow-sm">
     <div class="card-body">
-        <h4 class="mb-3">Crear usuario</h4>
+        <h4 class="mb-3"><i class="bi bi-person-plus-fill me-2"></i>Crear usuario</h4>
         <form method="POST" action="<?= APP_URL ?>/users/store" class="row g-3">
             <input type="hidden" name="csrf_token" value="<?= csrf_token() ?>">
 
@@ -40,8 +40,8 @@
                 </select>
             </div>
             <div class="col-12 d-flex justify-content-between">
-                <a href="<?= APP_URL ?>/users" class="btn btn-secondary">Volver</a>
-                <button class="btn btn-primary" type="submit">Guardar</button>
+                <a href="<?= APP_URL ?>/users" class="btn btn-secondary"><i class="bi bi-arrow-left me-1"></i>Volver</a>
+                <button class="btn btn-primary" type="submit"><i class="bi bi-check2-circle me-1"></i>Guardar</button>
             </div>
         </form>
     </div>

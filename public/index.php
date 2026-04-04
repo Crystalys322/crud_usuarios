@@ -29,11 +29,19 @@ $resource = $segments[0] ?? '';
 $action = $segments[1] ?? '';
 $id = isset($segments[2]) ? (int) $segments[2] : null;
 
+$controllerMap = [
+    'auth' => 'AuthController',
+    'dashboard' => 'DashboardController',
+    'users' => 'UserController',
+    'roles' => 'RoleController',
+    'departments' => 'DepartmentController',
+];
+
 if ($resource === '') {
     $controllerName = DEFAULT_CONTROLLER;
     $method = DEFAULT_METHOD;
 } else {
-    $controllerName = ucfirst($resource) . 'Controller';
+    $controllerName = $controllerMap[$resource] ?? ucfirst($resource) . 'Controller';
     $method = $action ?: 'index';
 }
 

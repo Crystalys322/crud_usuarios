@@ -3,7 +3,7 @@
         <div class="card shadow-sm">
             <div class="card-body">
                 <h6 class="text-secondary">Usuarios</h6>
-                <h2 class="fw-bold"><?= (int) $usersCount ?></h2>
+                <h2 class="fw-bold"><i class="bi bi-people me-2"></i><?= (int) $usersCount ?></h2>
             </div>
         </div>
     </div>
@@ -11,7 +11,7 @@
         <div class="card shadow-sm">
             <div class="card-body">
                 <h6 class="text-secondary">Roles</h6>
-                <h2 class="fw-bold"><?= (int) $rolesCount ?></h2>
+                <h2 class="fw-bold"><i class="bi bi-person-badge me-2"></i><?= (int) $rolesCount ?></h2>
             </div>
         </div>
     </div>
@@ -19,7 +19,7 @@
         <div class="card shadow-sm">
             <div class="card-body">
                 <h6 class="text-secondary">Departamentos</h6>
-                <h2 class="fw-bold"><?= (int) $departmentsCount ?></h2>
+                <h2 class="fw-bold"><i class="bi bi-diagram-3 me-2"></i><?= (int) $departmentsCount ?></h2>
             </div>
         </div>
     </div>

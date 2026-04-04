@@ -2,7 +2,7 @@
     <div class="col-lg-5">
         <div class="card shadow-sm">
             <div class="card-body">
-                <h5>Nuevo departamento</h5>
+                <h5><i class="bi bi-diagram-3-fill me-2"></i>Nuevo departamento</h5>
                 <form method="POST" action="<?= APP_URL ?>/departments/store" class="row g-3">
                     <input type="hidden" name="csrf_token" value="<?= csrf_token() ?>">
                     <div class="col-12">
@@ -14,7 +14,7 @@
                         <input type="text" name="manager" class="form-control">
                     </div>
                     <div class="col-12 text-end">
-                        <button class="btn btn-primary">Guardar departamento</button>
+                        <button class="btn btn-primary"><i class="bi bi-floppy me-1"></i>Guardar departamento</button>
                     </div>
                 </form>
             </div>
@@ -23,7 +23,7 @@
     <div class="col-lg-7">
         <div class="card shadow-sm">
             <div class="card-body">
-                <h5>Listado de departamentos</h5>
+                <h5><i class="bi bi-card-list me-2"></i>Listado de departamentos</h5>
                 <table class="table table-striped">
                     <thead><tr><th>#</th><th>Nombre</th><th>Responsable</th></tr></thead>
                     <tbody>
