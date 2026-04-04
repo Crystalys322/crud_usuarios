@@ -1,5 +1,21 @@
 # AdminPro MVC (PHP + MySQL + Bootstrap)
 
+> 🚀 **Nueva ruta recomendada**: migración a stack moderno con **Laravel 12 + Next.js App Router + Tailwind CSS v4 + shadcn/ui + Sanctum**.
+
+## Monorepo moderno (nuevo)
+
+- `backend/` → Base Laravel 12 API (Sanctum-ready).
+- `frontend/` → Base Next.js App Router con Tailwind v4 y componentes UI.
+
+### Estado en este entorno
+
+No fue posible descargar paquetes externos (Packagist/NPM) por restricciones de red del contenedor, por eso se dejó:
+- estructura profesional de backend/frontend,
+- rutas/controladores API base,
+- plantilla inicial de Next.js con componentes.
+
+En tu máquina local, con internet, podrás completar la instalación real en minutos siguiendo `backend/README.md` y `frontend/README.md`.
+
 Proyecto profesional en **arquitectura MVC** con:
 
 - Autenticación segura (login, logout, contraseñas hasheadas)
