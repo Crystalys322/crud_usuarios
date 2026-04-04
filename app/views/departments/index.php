@@ -1,6 +1,6 @@
 <div class="row g-3">
     <div class="col-lg-5">
-        <div class="card shadow-sm">
+        <div class="card card-modern shadow-sm">
             <div class="card-body">
                 <h5><i class="bi bi-diagram-3-fill me-2"></i>Nuevo departamento</h5>
                 <form method="POST" action="<?= APP_URL ?>/departments/store" class="row g-3">
@@ -21,7 +21,7 @@
         </div>
     </div>
     <div class="col-lg-7">
-        <div class="card shadow-sm">
+        <div class="card card-modern shadow-sm">
             <div class="card-body">
                 <h5><i class="bi bi-card-list me-2"></i>Listado de departamentos</h5>
                 <table class="table table-striped">

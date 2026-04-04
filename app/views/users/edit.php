@@ -1,4 +1,4 @@
-<div class="card shadow-sm">
+<div class="card card-modern shadow-sm">
     <div class="card-body">
         <h4 class="mb-3"><i class="bi bi-pencil-square me-2"></i>Editar usuario</h4>
         <form method="POST" action="<?= APP_URL ?>/users/update/<?= (int) $user['id'] ?>" class="row g-3">

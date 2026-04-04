@@ -3,9 +3,19 @@
     <a href="<?= APP_URL ?>/users/create" class="btn btn-primary"><i class="bi bi-person-plus-fill me-1"></i>Nuevo usuario</a>
 </div>
 
-<div class="card shadow-sm">
+<div class="card card-modern shadow-sm">
+    <div class="card-body border-bottom">
+        <div class="row g-2 align-items-center">
+            <div class="col-md-6">
+                <div class="input-group">
+                    <span class="input-group-text"><i class="bi bi-search"></i></span>
+                    <input id="userSearch" type="text" class="form-control" placeholder="Buscar por nombre, email, rol o departamento...">
+                </div>
+            </div>
+        </div>
+    </div>
     <div class="table-responsive">
-        <table class="table table-hover align-middle mb-0">
+        <table id="usersTable" class="table table-hover align-middle mb-0">
             <thead class="table-dark">
             <tr>
                 <th>#</th>

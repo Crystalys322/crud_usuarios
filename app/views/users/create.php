@@ -1,4 +1,4 @@
-<div class="card shadow-sm">
+<div class="card card-modern shadow-sm">
     <div class="card-body">
         <h4 class="mb-3"><i class="bi bi-person-plus-fill me-2"></i>Crear usuario</h4>
         <form method="POST" action="<?= APP_URL ?>/users/store" class="row g-3">

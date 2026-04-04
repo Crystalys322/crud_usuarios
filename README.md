@@ -7,6 +7,7 @@ Proyecto profesional en **arquitectura MVC** con:
 - Dashboard ejecutivo
 - Formularios con protección CSRF
 - Interfaz Bootstrap 5
+- UI moderna: modo oscuro/claro, iconografía Bootstrap Icons y búsqueda en vivo de usuarios
 
 ## Estructura
 
