@@ -1,0 +1,42 @@
+version: '3.9'
+services:
+  mysql:
+    image: mysql:8.4
+    container_name: adminpro_mysql
+    restart: unless-stopped
+    environment:
+      MYSQL_DATABASE: adminpro
+      MYSQL_USER: adminpro
+      MYSQL_PASSWORD: adminpro123
+      MYSQL_ROOT_PASSWORD: root
+    ports:
+      - "3306:3306"
+    volumes:
+      - mysql_data:/var/lib/mysql
+
+  backend:
+    image: php:8.2-cli
+    container_name: adminpro_backend
+    working_dir: /var/www/backend
+    volumes:
+      - ./backend:/var/www/backend
+    command: sh -c "php -S 0.0.0.0:8000 -t public"
+    ports:
+      - "8000:8000"
+    depends_on:
+      - mysql
+
+  frontend:
+    image: node:20-alpine
+    container_name: adminpro_frontend
+    working_dir: /app
+    volumes:
+      - ./frontend:/app
+    command: sh -c "npm install && npm run dev -- --hostname 0.0.0.0 --port 3000"
+    ports:
+      - "3000:3000"
+    depends_on:
+      - backend
+
+volumes:
+  mysql_data:

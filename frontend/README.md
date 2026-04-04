@@ -20,5 +20,10 @@ npx shadcn@latest init
 ## Variables esperadas
 - `NEXT_PUBLIC_API_URL=http://localhost:8000/api`
 
+## Rutas incluidas
+- `/` landing
+- `/login` login conectado al endpoint `/api/login`
+- `/dashboard` panel protegido por middleware
+
 ## Nota
 En este entorno no fue posible descargar paquetes externos, así que se dejó una base de estructura y componentes para arrancar rápido.

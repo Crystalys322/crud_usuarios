@@ -16,6 +16,16 @@ No fue posible descargar paquetes externos (Packagist/NPM) por restricciones de 
 
 En tu máquina local, con internet, podrás completar la instalación real en minutos siguiendo `backend/README.md` y `frontend/README.md`.
 
+### Setup rápido del stack moderno
+
+```bash
+bash scripts/setup_modern_stack.sh
+```
+
+Luego:
+- Backend API: `http://localhost:8000`
+- Frontend Next: `http://localhost:3000`
+
 Proyecto profesional en **arquitectura MVC** con:
 
 - Autenticación segura (login, logout, contraseñas hasheadas)
