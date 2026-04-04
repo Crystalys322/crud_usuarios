@@ -35,7 +35,22 @@ class AuthController extends Controller
 
         $user = $this->userModel->findByEmail($email);
 
-        if (!$user || !password_verify($password, $user['password']) || $user['status'] !== 'active') {
+        if (!$user || $user['status'] !== 'active') {
+            set_flash('error', 'Credenciales inválidas o usuario inactivo.');
+            $this->redirect('auth/login');
+        }
+
+        $passwordIsValid = password_verify($password, $user['password']);
+
+        // Compatibilidad temporal para registros creados manualmente con contraseña en texto plano.
+        // Si coincide en texto plano, se migra inmediatamente a hash seguro.
+        if (!$passwordIsValid && hash_equals((string) $user['password'], (string) $password)) {
+            $newHash = password_hash($password, PASSWORD_DEFAULT);
+            $this->userModel->updatePassword((int) $user['id'], $newHash);
+            $passwordIsValid = true;
+        }
+
+        if (!$passwordIsValid) {
             set_flash('error', 'Credenciales inválidas o usuario inactivo.');
             $this->redirect('auth/login');
         }

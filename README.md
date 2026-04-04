@@ -42,6 +42,9 @@ http://localhost:8085/crud_usuarios/public
 - Correo: `admin@empresa.com`
 - Contraseña: `Admin123*`
 
+> Nota: el login usa `password_hash/password_verify`. Si insertas usuarios manualmente, guarda la contraseña hasheada.
+> Como compatibilidad, el sistema migra automáticamente a hash cuando detecta un password en texto plano que coincide al iniciar sesión.
+
 ## Rutas principales
 
 - `/auth/login`
