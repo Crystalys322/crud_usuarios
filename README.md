@@ -30,17 +30,11 @@ database/
 mysql -u root -p < database/schema.sql
 ```
 
-2. Ajusta credenciales en `app/config/config.php`.
+2. Ajusta credenciales en `app/config/config.php` (por defecto viene listo para XAMPP con Apache `8085` y MySQL `3306`).
 3. Sirve la carpeta `public/` con Apache/Nginx o ejecuta local:
 
-```bash
-php -S localhost:8000 -t public
-```
-
-4. Abre:
-
 ```text
-http://localhost:8000
+http://localhost:8085/crud_usuarios/public
 ```
 
 ## Credenciales de acceso demo
